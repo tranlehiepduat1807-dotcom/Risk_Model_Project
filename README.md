@@ -66,7 +66,7 @@ from risk_model.value_at_risk import summarize_var
 from risk_model.volatility import GARCH11
 
 # 1. Load & clean OHLCV data
-df = load_price_history("prices.csv")
+df = load_price_history("TPS_prices.csv")
 
 # 2. Compute log returns
 returns = compute_log_returns(df["close"])
@@ -89,7 +89,7 @@ print(f"20-day volatility forecast: {garch.forecast_volatility(horizon=20)[-1]:.
 Run the full worked example against a real dataset:
 
 ```bash
-python examples/run_tps_analysis.py examples/sample_data/prices.csv
+python examples/run_risk_analysis.py examples/sample_data/TPS_prices.csv
 ```
 
 ## Module overview
