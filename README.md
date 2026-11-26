@@ -1,4 +1,4 @@
-# risk-model
+# Market-Risk-Model
 
 A lightweight, dependency-minimal **market risk analytics library** implementing industry-standard risk measurement techniques used by securities firms, banks, and asset managers worldwide.
 
